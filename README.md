@@ -11,8 +11,7 @@
 
 ---
 
-I build backend services and REST APIs with ASP.NET Core, Entity Framework Core and SQL Server,
-alongside hands-on frontend experience in Angular and TypeScript.
+I design and build backend systems with ASP.NET Core, Entity Framework Core and SQL Server, owning architecture, performance and production stability, with hands-on frontend experience in React, Angular and TypeScript.
 
 ## Professional Work
 
